@@ -38,11 +38,6 @@ In the desktop app, where `/plugin` does not run: click **+** next to the prompt
 box, then **Plugins**, **Add marketplace** with `mihansen-az/claude-usage-bars`,
 then **Add plugin**.
 
-> While this repository is private, installing works only for people who can
-> read it on GitHub and whose machine already has a git credential for
-> github.com (an SSH key, or `gh auth login` followed by `gh auth setup-git`).
-> The install never prompts for one.
-
 ## Update or remove
 
 ```
