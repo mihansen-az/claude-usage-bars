@@ -3,6 +3,8 @@
 A Claude Code mod that puts coloured usage bars above the prompt, so you can
 see at a glance how much room you have left:
 
+![usage-bars in the Claude desktop app: context, 5-hour and 7-day bars with session cost](assets/screenshot.png)
+
 - **Context**: how full the context window is (`9% · 91k/1000k`)
 - **5-hour** and **7-day**: rate-limit usage and when each window resets
 - **Cost**: what the current session has cost so far
@@ -59,6 +61,7 @@ Restart Claude Code after updating.
 | `hooks/hooks.json` | Points Claude Code at the hooks module |
 | `hooks/register.tsx` | Gathers the usage numbers and draws the bars |
 | `types/index.d.ts` | Type contract for the state the mod keeps |
+| `assets/screenshot.png` | The screenshot at the top of this README |
 
 ## Development
 
