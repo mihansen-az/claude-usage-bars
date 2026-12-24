@@ -6,8 +6,13 @@ see at a glance how much room you have left:
 ![usage-bars in the Claude desktop app: context, 5-hour and 7-day bars with session cost](assets/screenshot.png)
 
 - **Context**: how full the context window is (`9% · 91k/1000k`)
-- **5-hour** and **7-day**: rate-limit usage and when each window resets
+- **5-hour** and **7-day**: rate-limit usage, pace, and when each window resets
 - **Cost**: what the current session has cost so far
+
+**Pace** is the percent of the limit used minus the percent of the window that
+has passed. `Pace +20%` means you're using it faster than the time is passing,
+and `Pace -10%` means slower. A vertical line on the bar marks how much of the
+window has passed.
 
 Each bar turns from green to amber at 60% and to red at 85%.
 
